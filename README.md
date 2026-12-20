@@ -1,2 +1,14 @@
 # StrimRod-releases
-Standalone Windows builds and release notes for StrimRod (Tettr).
+
+Local Windows utility by **Tettr**. This repository hosts release builds and update metadata for the application.
+
+## Ownership & Attribution
+- Original Author: **Tettr**
+- Core architecture, licensing protocol, and original branding belong to Tettr.
+- Personal / non-commercial use follows the author's release terms. Commercial usage, redistribution, or custom integrations require a separate written agreement.
+
+## Updates
+Update checks use the GitHub Releases API (`releases/latest`) when the repository is public. Source code is not hosted here.
+
+## Support
+Tips / donations: https://donatello.to/Tettr
