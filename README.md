@@ -1,17 +1,60 @@
-# StrimRod-releases
+# StrimRod
 
-Local Windows utility by **Tettr**. This repository hosts release builds and update metadata for the application.
+**Go live, and your Discord and Telegram know about it automatically.**
 
-## Ownership & Attribution
-- Original Author: **Tettr**
-- Core architecture, licensing protocol, and original branding belong to Tettr.
-- Personal / non-commercial use follows the author's release terms. Commercial usage, redistribution, or custom integrations require a separate written agreement.
+StrimRod is a free Windows app that watches your YouTube and Twitch channels and posts a ready “I’m live” announcement with links to your Telegram chats and Discord channels. It runs on your own computer: no account, no server, your keys stay with you.
+
+![Dashboard](screenshots/dashboard.png)
+
+## What it does
+
+- Detects your streams on **YouTube** and **Twitch**
+- Posts announcements to **Telegram** (via your own bot) and **Discord** (via webhooks), up to 7 chats/channels of each
+- One combined message if you stream on both platforms at once
+- Each stream is announced **once**, even if you restart the app
+- Optional **preview image**: in Discord it appears on top, with your text and links below
+- Your own text, call to action, link labels and emoji
+- `@everyone` / `@here` are **off by default**
+- Runs from the system tray, can start with Windows
+- Interface in English, Русский, Українська, Deutsch, Français, Español
+
+## Download and install
+
+1. Open the [**Releases**](../../releases/latest) page and download `StrimRod.exe`.
+2. Run it. No installer needed.
+3. Follow the setup guide: [English](#) · [Українська](#).
+
+> **Windows warning?** The app is not signed with a paid certificate yet, so Windows SmartScreen may say “unknown publisher”.
+> Click **More info → Run anyway**. You can also scan the file on VirusTotal before running it.
+
+## Your data
+
+- Keys, tokens and webhook links are stored only on your PC, encrypted with Windows’ built-in protection
+- They are sent only to the service they belong to (YouTube, Twitch, Telegram, Discord)
+- The app never asks for your account passwords
+- If update checking is on, only the app’s version number is sent
 
 ## Updates
-Update checks use the GitHub Releases API (`releases/latest`) when the repository is public. Source code is not hosted here.
 
-## Contact
-Email: `strimrod@ukr.net` (or Discord: `tettr01` / Telegram: `@tettr0001`).
+The app can tell you when a new version is out (it checks the latest release of this repository). Nothing is installed automatically: the button opens the release page.
 
-## Support
-Tips / donations: https://donatello.to/Tettr
+## Русский / Українська
+
+**RU:** StrimRod — бесплатная программа для Windows: сама замечает ваш стрим на YouTube/Twitch и отправляет анонс в Telegram и Discord. Работает локально, без аккаунтов и сервера. Скачайте `StrimRod.exe` на странице Releases.
+
+**UA:** StrimRod — безкоштовна програма для Windows: сама помічає ваш стрім на YouTube/Twitch і надсилає анонс у Telegram та Discord. Працює локально, без акаунтів і сервера. Завантажте `StrimRod.exe` на сторінці Releases.
+
+## Terms of use
+
+Free for personal, non-commercial use. Commercial use, redistribution, or custom integrations require a separate written agreement with the author.
+
+## Ownership
+
+Original author: Tettr. The name, branding and the application are the author’s work. Source code is not hosted in this repository.
+
+## Contact and support
+
+- Email: strimrod@ukr.net
+- Discord: `tettr01` · Telegram: [@tettr0001](https://t.me/tettr0001)
+- Found a bug? [Open an issue](../../issues) and attach `log.txt` from `%APPDATA%\StrimRod` (keys are masked in it).
+- Tips / donations: https://donatello.to/Tettr
