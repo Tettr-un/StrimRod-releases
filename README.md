@@ -11,7 +11,7 @@ Local Windows utility by **Tettr**. This repository hosts release builds and upd
 Update checks use the GitHub Releases API (`releases/latest`) when the repository is public. Source code is not hosted here.
 
 ## Contact
-Email: `strimrod@ukr.net` (or Discord: tettr01 / Telegram @tettr0001).
+Email: `strimrod@ukr.net` (or Discord: `tettr01` / Telegram: `@tettr0001`).
 
 ## Support
 Tips / donations: https://donatello.to/Tettr
