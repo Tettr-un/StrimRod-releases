@@ -4,7 +4,7 @@
 
 StrimRod is a free Windows app that watches your YouTube and Twitch channels and posts a ready “I’m live” announcement with links to your Telegram chats and Discord channels. It runs on your own computer: no account, no server, your keys stay with you.
 
-![Dashboard](<img width="661" height="567" alt="11" src="https://github.com/user-attachments/assets/c1706aca-edb0-4274-8352-e8fed9a89e8f" />
+![Dashboard](<img width="661" height="567" alt="Screen" src="https://github.com/user-attachments/assets/398bc418-318d-457c-8b7f-73d4adda778c" />
 )
 
 ## What it does
