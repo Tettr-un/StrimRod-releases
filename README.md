@@ -22,7 +22,7 @@ StrimRod is a free Windows app that watches your YouTube and Twitch channels and
 
 1. Open the [**Releases**](../../releases/latest) page and download `StrimRod.exe`.
 2. Run it. No installer needed.
-3. Follow the setup guide: [English](#) · [Українська](#) · [Русский](#)
+3. Follow the setup guide: [English](#) · [Українська](#) · [Русский](#) · [Deutsch](#) · [Français](#) · [Español](#)
 
 > **Windows warning?** The app is not signed with a paid certificate yet, so Windows SmartScreen may say “unknown publisher”.
 > Click **More info → Run anyway**. You can also scan the file on VirusTotal before running it.
