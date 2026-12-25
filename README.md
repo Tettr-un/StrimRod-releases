@@ -4,20 +4,21 @@
 
 [Live demo](https://tettr-un.github.io/StrimRod-releases/)
 
-**Go live, and your Discord and Telegram know about it automatically.**
+**Go live or drop a new video, and your Discord and Telegram know about it automatically.**
 
-StrimRod is a free Windows app that watches your YouTube and Twitch channels and posts a ready “I’m live” announcement with links to your Telegram chats and Discord channels. It runs on your own computer with a simplified account setup and no manual API key configuration for stream checks.
+StrimRod is a free Windows app that watches your YouTube and Twitch channels and posts ready announcements for live streams and new YouTube videos (including optional Shorts) with links to your Telegram chats and Discord channels. It runs on your own computer with a simplified account setup and no manual API key configuration.
 
 ![Dashboard](Screen.png)
 
 ## What it does
 
 - Detects your streams on **YouTube** and **Twitch** without requiring API keys for monitoring
+- Announces **new YouTube videos** (and optional **Shorts**, off by default) without a YouTube API key
 - Posts announcements to **Telegram** (via your own bot) and **Discord** (via webhooks), up to 7 chats/channels of each
 - One combined message if you stream on both platforms at once
-- Each stream is announced **once**, even if you restart the app
+- Each stream and video is announced **once**, even if you restart the app
 - Optional **preview image**: in Discord it appears on top, with your text and links below
-- Your own text, call to action, link labels and emoji
+- Your own text, call to action, link labels (separately for streams, videos and Shorts) and emoji
 - `@everyone` / `@here` are **off by default**
 - Runs from the system tray, can start with Windows
 - Interface in English, Русский, Українська, Deutsch, Français, Español
@@ -44,9 +45,9 @@ The app can tell you when a new version is out (it checks the latest release of 
 
 ## Русский / Українська
 
-**RU:** StrimRod — бесплатная программа для Windows: сама замечает ваш стрим на YouTube/Twitch и отправляет анонс в Telegram и Discord. Упрощённое подключение каналов без ручной настройки API-ключей для проверки эфиров. Скачайте `StrimRod.exe` на странице Releases.
+**RU:** StrimRod — бесплатная программа для Windows: сама замечает ваш стрим на YouTube/Twitch и новые видео на YouTube (плюс опциональные Shorts) и отправляет анонс в Telegram и Discord. Упрощённое подключение каналов без ручной настройки API-ключей. Скачайте `StrimRod.exe` на странице Releases.
 
-**UA:** StrimRod — безкоштовна програма для Windows: сама помічає ваш стрім на YouTube/Twitch і надсилає анонс у Telegram та Discord. Спрощене підключення каналів без ручного налаштування API-ключів для перевірки ефірів. Завантажте `StrimRod.exe` на сторінці Releases.
+**UA:** StrimRod — безкоштовна програма для Windows: сама помічає ваш стрім на YouTube/Twitch і нові відео на YouTube (плюс опціональні Shorts) та надсилає анонс у Telegram і Discord. Спрощене підключення каналів без ручного налаштування API-ключів. Завантажте `StrimRod.exe` на сторінці Releases.
 
 ## Terms of use
 
